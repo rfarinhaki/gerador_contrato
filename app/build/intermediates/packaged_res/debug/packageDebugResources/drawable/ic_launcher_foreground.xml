@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="22"
+        android:translateY="22">
+        <!-- Document icon -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M16,4 L44,4 L60,20 L60,60 L16,60 Z" />
+        <path
+            android:fillColor="#7B2D8E"
+            android:pathData="M44,4 L44,20 L60,20 Z" />
+        <!-- Lines on document -->
+        <path
+            android:strokeColor="#7B2D8E"
+            android:strokeWidth="2"
+            android:pathData="M24,28 L52,28" />
+        <path
+            android:strokeColor="#7B2D8E"
+            android:strokeWidth="2"
+            android:pathData="M24,36 L52,36" />
+        <path
+            android:strokeColor="#7B2D8E"
+            android:strokeWidth="2"
+            android:pathData="M24,44 L44,44" />
+        <!-- Signature line -->
+        <path
+            android:strokeColor="#7B2D8E"
+            android:strokeWidth="1.5"
+            android:pathData="M24,52 L44,52" />
+    </group>
+</vector>
